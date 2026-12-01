@@ -21,4 +21,7 @@ I am a freelance artist, I design characters all the time. I draw all the time :
 
 Have toyhouse? Check mine out! https://toyhou.se/clwn_teeth
 
-Thank you for reading!
+I do commissions through cash app! $10-20 each!
+Here are some examples!
+
+example [one](https://f2.toyhou.se/file/f2-toyhou-se/images/131463683_LhxrEHZa764k3qH.png) , example [two](https://f2.toyhou.se/file/f2-toyhou-se/images/131463692_b7rZMKvgG9lbg76.png) , example [three](https://f2.toyhou.se/file/f2-toyhou-se/images/131855801_f4fpAadj21IgRVQ.png)
